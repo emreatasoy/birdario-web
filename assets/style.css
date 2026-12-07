@@ -355,6 +355,14 @@ section { padding-block: clamp(64px, 9vw, 120px); }
 .foot { border-block-start: 1px solid var(--line); padding-block: 44px 52px; color: var(--muted); font-size: 15px; }
 .foot-in { display: grid; grid-template-columns: 1.4fr 2fr 1fr; gap: 32px; align-items: start; }
 .foot-brand .brand { color: var(--ink); margin-block-end: 10px; }
+.social { display: flex; gap: 10px; margin-block-start: 16px; }
+.social a {
+  display: grid; place-items: center; width: 40px; height: 40px; border-radius: 12px;
+  border: 1px solid var(--line); color: var(--muted); transition: color .2s, border-color .2s;
+}
+.social a:hover { color: var(--ink); border-color: var(--ink); }
+.social svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.social svg .dot, .social svg .fill { fill: currentColor; stroke: none; }
 .foot-langs { display: flex; flex-wrap: wrap; gap: 6px 18px; }
 .foot-langs a { text-decoration: none; }
 .foot-langs a:hover, .foot-meta a:hover { color: var(--ink); }
